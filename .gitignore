@@ -1,0 +1,13 @@
+# SSL certificates (you might want to generate these locally)
+/etc/nginx/ssl/
+/etc/ssl/mysecurewebserver/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Backup files
+*~
